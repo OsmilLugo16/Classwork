@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<header>
+    <h1>forms</h1>
+</header>
+  <form action="process_blog.py" method="get">
+  <label for="feelings">How was your week?</label>
+  <input id="feelings" type="text" name="feeling" list="feelings1" placeholder="how is your week?">
+      <br>
+      <label for="goodstuff">good stuff this week.</label>
+      <textarea id="goodstuff" name="goodstuff" style="display:inline-block; margin-top:20px;">place holder</textarea>
+ <datalist id="feelings1">
+     <option value="bad"></option>
+     <option value="normal"></option>
+     <option value="nothing new"></option>
+ </datalist>
+  <br>
+    <datalist id="weeklyfeelings">
+        <option value="great"></option>
+        <option value="good"></option>
+        <option value="boring"></option>
+    </datalist>
+<label for="feelings2">How did school go?</label>
+<input id="feelings2" type="text" list="weeklyfeelings" name="feelings2" >
+      <br>
+      <label for="badweek">bad week</label>
+      <textarea id="badweek" name="bad">place holder</textarea>
+      <button type="submit">submit form</button>
+</form>
+</body>
+</html>
